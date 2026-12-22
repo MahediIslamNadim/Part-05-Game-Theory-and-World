@@ -1,2 +1,14 @@
-# Part-05-Game-Theory-and-World
-Part 05: Game Theory &amp; How the World Works — Incentives, Nash Equilibrium, Economics, Psychology, and Geopolitics
+# Part 05: Game Theory & How the World Works
+
+**স্তর:** Strategy Core (মানুষ, সমাজ, অর্থনীতি ও সিদ্ধান্ত বিজ্ঞান)
+
+## এই Part-এ কী কী থাকবে
+* `01-game-theory-fundamentals/` — Players, Incentives, `Payoff Matrix`, `Nash Equilibrium`, `Prisoner's Dilemma`
+* `02-repeated-games-and-moats/` — Trust, Tit-for-Tat, Zero-Sum বনাম Positive-Sum, `Second-Order Thinking`
+* `03-psychology-and-biases/` — `Cognitive Biases`, ম্যানিপুলেশন চেনা ও সিদ্ধান্তের ভুল এড়ানো
+* `04-economics-and-geopolitics/` — টাকা, চাহিদা-যোগান, বাজার কাঠামো ও বিশ্ব-রাজনীতির প্যাটার্ন
+
+## নেভিগেশন
+| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
+| :--- | :--- | :--- |
+| [Part-04-Faith-Ethics-Character](https://github.com/MahediIslamNadim/Part-04-Faith-Ethics-Character) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-06-Electronics-Fundamentals](https://github.com/MahediIslamNadim/Part-06-Electronics-Fundamentals) |
