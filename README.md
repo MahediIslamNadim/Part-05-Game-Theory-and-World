@@ -4,7 +4,8 @@
 
 ## প্রকাশিত অধ্যায়সমূহ
 
-1. [Lesson 01: Incentives, Payoff Matrix ও Nash Equilibrium — দুনিয়া যে অদৃশ্য নিয়মে চলে](./01-game-theory-fundamentals/lesson-01-incentives-payoff-matrix-nash-equilibrium.md) | [Audio / Read-Aloud Script](./01-game-theory-fundamentals/lesson-01-audio-script.txt)
+1. [Lesson 01: Incentives, Payoff Matrix ও Nash Equilibrium — দুনিয়া যে অদৃশ্য নিয়মে চলে](./01-game-theory-fundamentals/lesson-01-incentives-payoff-matrix-nash-equilibrium.md) | [Audio Script](./01-game-theory-fundamentals/lesson-01-audio-script.txt)
+2. [Lesson 02: Repeated Games ও Second-Order Thinking — পরের ২ চাল আগে দেখার কৌশল](./02-repeated-games-and-moats/lesson-02-repeated-games-trust-second-order.md) | [Audio Script](./02-repeated-games-and-moats/lesson-02-audio-script.txt)
 
 ## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-game-theory-fundamentals/` — Players, Incentives, `Payoff Matrix`, `Nash Equilibrium`, `Prisoner's Dilemma`
