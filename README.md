@@ -2,7 +2,11 @@
 
 **স্তর:** Strategy Core (মানুষ, সমাজ, অর্থনীতি ও সিদ্ধান্ত বিজ্ঞান)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: Incentives, Payoff Matrix ও Nash Equilibrium — দুনিয়া যে অদৃশ্য নিয়মে চলে](./01-game-theory-fundamentals/lesson-01-incentives-payoff-matrix-nash-equilibrium.md) | [Audio / Read-Aloud Script](./01-game-theory-fundamentals/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-game-theory-fundamentals/` — Players, Incentives, `Payoff Matrix`, `Nash Equilibrium`, `Prisoner's Dilemma`
 * `02-repeated-games-and-moats/` — Trust, Tit-for-Tat, Zero-Sum বনাম Positive-Sum, `Second-Order Thinking`
 * `03-psychology-and-biases/` — `Cognitive Biases`, ম্যানিপুলেশন চেনা ও সিদ্ধান্তের ভুল এড়ানো
