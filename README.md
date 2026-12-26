@@ -1,6 +1,6 @@
 # Part 05: Game Theory & How the World Works (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Incentives`, `Nash Equilibrium`, `Repeated Games`, `Signaling`, `Tragedy of the Commons` এবং `BATNA & Win-Win Negotiation` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Incentives`, `Nash Equilibrium`, `Repeated Games`, `Signaling`, `Tragedy of the Commons`, `BATNA`, এবং `Network Effects & Business Moats` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [Information Asymmetry, Signaling ও Market for Lemons](03-signaling-and-asymmetry/lesson-03-information-asymmetry-signaling-and-lemons.md) | [অডিও স্ক্রিপ্ট](03-signaling-and-asymmetry/lesson-03-audio-script.txt)
 - **Lesson 04:** [Tragedy of the Commons ও যৌথ সম্পদ রক্ষা](04-tragedy-of-commons-and-institutions/lesson-04-tragedy-of-the-commons-and-cooperation.md) | [অডিও স্ক্রিপ্ট](04-tragedy-of-commons-and-institutions/lesson-04-audio-script.txt)
 - **Lesson 05:** [BATNA, Win-Win Negotiation ও Auction](05-negotiation-and-batna/lesson-05-batna-win-win-negotiation-and-auctions.md) | [অডিও স্ক্রিপ্ট](05-negotiation-and-batna/lesson-05-audio-script.txt)
+- **Lesson 06:** [Network Effects ও Business Moats](06-network-effects-and-moats/lesson-06-network-effects-economies-of-scale-and-business-moats.md) | [অডিও স্ক্রিপ্ট](06-network-effects-and-moats/lesson-06-audio-script.txt)
