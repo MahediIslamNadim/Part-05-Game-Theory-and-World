@@ -1,6 +1,6 @@
 # Part 05: Game Theory & How the World Works (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Incentives`, `Nash Equilibrium`, `Repeated Games`, `Signaling`, `Tragedy of the Commons`, `BATNA`, `Network Effects & Business Moats`, `Principal-Agent Problem & Skin in the Game`, এবং `Mechanism Design & Pricing Psychology` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Incentives`, `Nash Equilibrium`, `Repeated Games`, `Signaling`, `Tragedy of the Commons`, `BATNA`, `Network Effects & Business Moats`, `Principal-Agent Problem & Skin in the Game`, `Mechanism Design & Pricing Psychology`, এবং `Tit-for-Tat & Evolutionary Game Theory` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -12,3 +12,4 @@
 - **Lesson 06:** [Network Effects ও Business Moats](06-network-effects-and-moats/lesson-06-network-effects-economies-of-scale-and-business-moats.md) | [অডিও স্ক্রিপ্ট](06-network-effects-and-moats/lesson-06-audio-script.txt)
 - **Lesson 07:** [Principal-Agent Problem, Moral Hazard ও Skin in the Game](07-principal-agent-and-skin-in-the-game/lesson-07-principal-agent-problem-moral-hazard-and-skin-in-the-game.md) | [অডিও স্ক্রিপ্ট](07-principal-agent-and-skin-in-the-game/lesson-07-audio-script.txt)
 - **Lesson 08:** [Mechanism Design, Reverse Game Theory ও Pricing Psychology](08-mechanism-design-and-pricing/lesson-08-mechanism-design-incentive-alignment-and-pricing-psychology.md) | [অডিও স্ক্রিপ্ট](08-mechanism-design-and-pricing/lesson-08-audio-script.txt)
+- **Lesson 09:** [Tit-for-Tat, Evolutionary Game Theory ও বিশ্বাসযোগ্যতার (Credibility) বিজ্ঞান](09-evolutionary-games-and-cooperation/lesson-09-tit-for-tat-evolutionary-game-theory-and-credibility.md) | [অডিও স্ক্রিপ্ট](09-evolutionary-games-and-cooperation/lesson-09-audio-script.txt)
