@@ -79,8 +79,6 @@ graph TD
 
 ### ৪.২ Python সিমুলেশন: Winner's Curse বনাম Bid Shading
 
-নিচের Python কোডটি ১,০০০ বার কয়েন-জার নিলাম চালিয়ে দেখায়—কেন Naive বিডাররা গড়ে লোকসান করে আর Smart বিডাররা লাভ করে:
-
 ```python
 import random
 
@@ -92,7 +90,6 @@ def simulate_common_value_auction(n_bidders=8, rounds=1000, shade_factor=1.0):
     wins = 0
 
     for _ in range(rounds):
-        # প্রতিটি বিডারের অনুমানে +/- 120 টাকার নয়েজ আছে
         estimates = [true_value + random.gauss(0, 80) for _ in range(n_bidders)]
         bids = [est * shade_factor for est in estimates]
         winning_bid = max(bids)
